@@ -153,12 +153,6 @@ minatoreplay-03d-P2T8-J1W4@30-11-2026 23:59:59
 
 KEYS DE 1 DIA
 
-minatoreplay-01d-L5V2-Z3F8@23-12-2026 22:50:59
-minatoreplay-01d-M7W6-A4G1@24-12-2026 02:50:59
-minatoreplay-01d-N3X9-B2H5@24-12-2026 02:50:59
-minatoreplay-01d-P8Y4-C6J1@30-12-2026 23:50:59
-minatoreplay-01d-Q2Z7-D9K3@30-12-2026 23:50:59
-minatoreplay-01d-R5A1-E7L6@30-12-2026 23:50:59
 minatoreplay-01d-S9B4-F2M8@30-12-2026 23:50:59
 minatoreplay-01d-T3C6-G5N1@30-12-2026 23:50:59
 minatoreplay-01d-V7D2-H9P4@30-12-2026 23:50:59
